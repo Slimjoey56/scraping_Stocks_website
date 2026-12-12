@@ -1,49 +1,30 @@
-# Stock Market Data Extraction with Python
+# Extracting Stock Data: APIs and Web Scraping
 
-A set of Jupyter notebooks exploring different approaches to retrieving and structuring stock market information.
+**Practice notebooks comparing two ways to collect financial data: the yfinance API and HTML scraping with BeautifulSoup and pandas.**
 
-## Overview
-
-The project includes exercises using web extraction, Pandas, and the `yfinance` Python package. It focuses on data acquisition and preparation rather than investment advice or automated trading.
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![yfinance](https://img.shields.io/badge/yfinance-API-6001D2) ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-4B8BBE) ![IBM Data Science](https://img.shields.io/badge/IBM-Data%20Science%20Certificate-052FAD?logo=ibm&logoColor=white)
 
 ## Notebooks
 
-- `project_with_yfinance.ipynb` — working with the yfinance package
-- `extracting_using_pandas.ipynb` — extracting tabular information with Pandas
-- `sraping_stock_website.ipynb` — website scraping exercise
-- `stock_extracting_using_web_extracting.ipynb` — stock-related web extraction
+| Notebook | What it covers |
+|---|---|
+| `sraping_stock_website.ipynb` | Apple (AAPL) company info, price history and dividends with `yfinance` |
+| `project_with_yfinance.ipynb` | Exercise using AMD: company info, sector and price history |
+| `stock_extracting_using_web_extracting.ipynb` | Scraping a historical price table with `requests` and BeautifulSoup |
+| `extracting_using_pandas.ipynb` | The same extraction done with `pandas.read_html` |
 
-## Repository Contents
+Saved outputs: `data/apple.json` and `amd.json` (company metadata).
 
-```text
-.
-├── data/
-├── amd.json
-├── extracting_using_pandas.ipynb
-├── project_with_yfinance.ipynb
-├── sraping_stock_website.ipynb
-├── stock_extracting_using_web_extracting.ipynb
-├── requirements.txt
-└── README.md
-```
-
-## Getting Started
-
-Launch Jupyter Notebook:
+## Run it
 
 ```bash
+pip install -r requirements.txt
 jupyter notebook
 ```
 
-Open and execute the notebook you want to explore. Some notebooks may depend on external services or pages that change over time.
-
-The `requirements.txt` file is currently empty, so install the libraries actually imported by the relevant notebook.
-
-## Notes
-
-Stock data can be delayed, incomplete, or revised by its source. This repository is an educational data extraction project and does not provide financial recommendations.
+Part of the IBM *Python Project for Data Science* course. These techniques feed into the [Tesla vs GameStop revenue dashboard](https://github.com/Slimjoey56/Revenue-Data-and-Building-a-Dashboard-v1).
 
 ## Author
 
-Jehosaphat Brobbey Impiani  
-[GitHub](https://github.com/Slimjoey56)
+**Jehosaphat Brobbey Impiani**
+[GitHub](https://github.com/Slimjoey56) · [LinkedIn](https://www.linkedin.com/in/jehosaphat-brobbey-impiani-9797b8252/)
