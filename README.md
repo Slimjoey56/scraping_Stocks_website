@@ -22,7 +22,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-Part of the IBM *Python Project for Data Science* course. These techniques feed into the [Tesla vs GameStop revenue dashboard](https://github.com/Slimjoey56/Revenue-Data-and-Building-a-Dashboard-v1).
+Part of the IBM *Python Project for Data Science* course. These techniques feed into the [Tesla vs GameStop revenue dashboard](https://github.com/Slimjoey56/tesla-gamestop-revenue-dashboard).
 
 ## Author
 
